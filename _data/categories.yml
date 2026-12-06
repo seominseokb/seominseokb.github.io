@@ -1,3 +1,7 @@
 - slug: career
   title: 취업 준비
   url: /categories/career.html
+  
+- slug: review
+  title: 리뷰
+  url: /categories/review.html
