@@ -119,6 +119,12 @@ Your theme is setup just like a normal Jekyll site! To test your theme, run `bun
 When your theme is released, only the files in `_layouts`, `_includes`, `_sass` and `assets` tracked with Git will be bundled.
 To add a custom directory to your theme-gem, please edit the regexp in `no-style-please.gemspec` accordingly.
 
+## Image color profiles
+
+On macOS, `bundle exec jekyll serve` runs the local Jekyll plugin in `_plugins/convert_images_to_srgb.rb`. Before each site build, it converts raster images under `img/` to sRGB with the built-in `sips` command. Newly added images are converted on the next build/rebuild, and already sRGB images are skipped. You can also run `./scripts/convert-images-to-srgb.sh` directly.
+
+GitHub Pages does not run custom Jekyll plugins, so run the local build before committing new images; this converts the source files themselves, which are then published as sRGB images. The plugin and converter are macOS-specific.
+
 ## License
 
 The theme is available as open source under the terms of the [MIT License](https://opensource.org/licenses/MIT).
