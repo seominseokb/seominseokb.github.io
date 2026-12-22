@@ -214,3 +214,7 @@ img {
 @media (max-width: 640px) {
   .post-gallery__slide { flex-basis: 92%; }
 }
+
+.task-list-item { list-style: none; }
+
+.task-list-item-checkbox { margin: 0 0.4em 0 -1.4em; }
